@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Camisetas de Leyenda | Diez camisetas que hicieron historia</title>
+
+    <!-- Metas -->
+    <meta charset="UTF-8">
+    <meta name="description" content="Colección de diez camisetas históricas de fútbol, de clubes y selecciones, con su historia, su temporada y sus curiosidades.">
+    <meta name="keywords" content="camisetas, fútbol, historia, retro, clubes, selecciones">
+    <meta name="author" content="Pablo Spinola Mayoral">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon/favicon.ico?v=2">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png?v=2">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png?v=2">
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon/android-icon-192x192.png?v=2">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-icon-180x180.png?v=2">
+
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Cabecera principal del sitio web -->
+    <header>
+        <!-- Menú de navegación -->
+        <nav class="navbar navbar-expand-md navbar-dark barra">
+            <div class="container">
+                <a class="navbar-brand marca" href="index.html">
+                    <img src="img/logo.svg" alt="Logo de Camisetas de Leyenda" width="40" height="40">
+                    <span>Camisetas de Leyenda</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#coleccion">Colección</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre el proyecto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Portada -->
+        <section class="portada">
+            <div class="container">
+                <p class="portada-etiqueta">Historia del fútbol en diez camisetas</p>
+                <h1>Camisetas de Leyenda</h1>
+                <p class="portada-texto">Del amarillo de Pelé en 1970 a la Décima del Real Madrid en 2014. Cada camiseta guarda una final, un jugador y una historia que merece contarse.</p>
+                <a class="btn btn-danger btn-lg" href="#coleccion">Ver la colección</a>
+            </div>
+        </section>
+    </header>
+
+    <!-- Contenido principal y único de la página -->
+    <main>
+        <section id="coleccion" class="container seccion">
+            <h2>La colección</h2>
+            <p id="pista" class="pista">Pasa el ratón por una camiseta para ver de qué va.</p>
+            <p id="ultima" class="ultima"></p>
+
+            <!-- Filtro por tipo de equipo -->
+            <div class="filtros" role="group" aria-label="Filtrar camisetas por tipo">
+                <input type="radio" class="btn-check" name="filtro" id="fTodas" checked>
+                <label class="btn btn-outline-danger" for="fTodas">Todas</label>
+
+                <input type="radio" class="btn-check" name="filtro" id="fClubes">
+                <label class="btn btn-outline-danger" for="fClubes">Clubes</label>
+
+                <input type="radio" class="btn-check" name="filtro" id="fSelecciones">
+                <label class="btn btn-outline-danger" for="fSelecciones">Selecciones</label>
+            </div>
+            <p id="contador" class="contador"></p>
+
+            <!-- Aquí se cargan las tarjetas desde data/camisetas.json -->
+            <div id="lista" class="row g-4"></div>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <div class="container seccion">
+                <h2>Sobre el proyecto</h2>
+                <p class="sobre-intro">Esta web es el trabajo final de Ingeniería Web I en la Universidad Alfonso X el Sabio. Todo el contenido se carga desde un archivo JSON y cada camiseta tiene su propia página de detalle.</p>
+                <div class="sobre-rejilla">
+                    <article class="sobre-caja">
+                        <h3>Datos reales</h3>
+                        <p>Marcas, patrocinadores, fechas y resultados proceden de fuentes públicas. En cada camiseta se enumeran las fuentes consultadas.</p>
+                    </article>
+                    <article class="sobre-caja">
+                        <h3>Fotos de las camisetas</h3>
+                        <p>Cada camiseta se muestra con su foto, que se carga desde la carpeta de imágenes según el dato que trae el archivo JSON.</p>
+                    </article>
+                    <article class="sobre-caja">
+                        <h3>Diseño adaptable</h3>
+                        <p>La página se adapta a ordenador, tablet y móvil gracias a Bootstrap y a media queries propias.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie">
+        <div class="container">
+            <p>&copy; 2026 Camisetas de Leyenda. Trabajo de Ingeniería Web I, Universidad Alfonso X el Sabio.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="js/camiseta.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

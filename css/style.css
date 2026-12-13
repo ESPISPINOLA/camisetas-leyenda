@@ -1,0 +1,383 @@
+/* ------------------------------------------------------------
+   style.css  -  Camisetas de Leyenda
+   Bootstrap pone la rejilla y el menú; aquí está la personalidad
+   de la web: colores, tipografías, tarjetas y media queries.
+   ------------------------------------------------------------ */
+
+/* --- Colores y base --- */
+:root {
+    --negro: #000000;
+    --carbon: #141414;
+    --gris: #1f1f1f;
+    --rojo: #ff1a1a;
+    --rojo-claro: #ff5c5c;
+    --texto: #f2f2f2;
+    --apagado: #b5b5b5;
+}
+
+body {
+    font-family: "Inter", Arial, Helvetica, sans-serif;
+    background-color: var(--negro);
+    color: var(--texto);
+    line-height: 1.65;
+}
+
+h1, h2, h3 {
+    font-family: "Oswald", Arial, Helvetica, sans-serif;
+    letter-spacing: 0.5px;
+}
+
+a {
+    color: var(--rojo-claro);
+}
+
+.seccion {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.seccion h2 {
+    font-size: 2.2rem;
+    margin-bottom: 0.75rem;
+}
+
+/* --- Menú --- */
+.barra {
+    background-color: var(--negro);
+    border-bottom: 2px solid var(--rojo);
+    box-shadow: 0 4px 14px rgba(255, 26, 26, 0.55);
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: "Oswald", Arial, Helvetica, sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+}
+
+.barra .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.barra .nav-link:hover,
+.barra .nav-link.active {
+    color: #ffffff;
+    text-shadow: 0 0 10px var(--rojo), 0 0 20px var(--rojo);
+}
+
+/* --- Portada: rayas como las de un campo de césped --- */
+.portada {
+    background-color: var(--negro);
+    color: #ffffff;
+    padding: 5rem 0 5.5rem 0;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 26, 26, 0.4);
+}
+
+.portada-etiqueta {
+    color: var(--rojo);
+    text-shadow: 0 0 10px rgba(255, 26, 26, 0.7);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.portada h1 {
+    font-size: 4.2rem;
+    font-weight: 700;
+    text-shadow: 0 0 12px rgba(255, 26, 26, 0.8), 0 0 28px rgba(255, 26, 26, 0.4);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.portada-texto {
+    max-width: 640px;
+    margin: 0 auto 2rem auto;
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* --- Colección --- */
+.pista {
+    min-height: 3.4rem;
+    padding: 0.6rem 1rem;
+    background-color: var(--carbon);
+    border-left: 5px solid var(--rojo);
+    border-radius: 6px;
+}
+
+.ultima {
+    min-height: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.contador {
+    font-size: 0.9rem;
+    color: var(--apagado);
+    margin-bottom: 1.25rem;
+}
+
+/* --- Tarjetas --- */
+.tarjeta {
+    display: block;
+    height: 100%;
+    background-color: var(--carbon);
+    border: 2px solid var(--rojo);
+    border-radius: 14px;
+    text-decoration: none;
+    color: var(--texto);
+    box-shadow: 0 0 8px var(--rojo), 0 0 16px rgba(255, 26, 26, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Efecto al pasar el ratón: la tarjeta sube, crece un poco y brilla en rojo */
+.tarjeta:hover {
+    transform: translateY(-8px) scale(1.04);
+    border-color: var(--rojo-claro);
+    box-shadow: 0 0 12px var(--rojo), 0 0 28px var(--rojo), 0 0 48px rgba(255, 26, 26, 0.45);
+    color: var(--texto);
+}
+
+.tarjeta-dibujo {
+    border-radius: 12px 12px 0 0;
+    background-color: #ffffff;
+    padding: 1.2rem;
+}
+
+.camiseta-foto {
+    display: block;
+    max-width: 100%;
+    max-height: 210px;
+    width: auto;
+    height: auto;
+    margin: 0 auto;
+}
+
+.detalle-dibujo .camiseta-foto {
+    max-height: 400px;
+}
+
+.camiseta-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 210px;
+    margin: 0 auto;
+}
+
+.tarjeta-texto {
+    padding: 1rem 1.2rem 1.3rem 1.2rem;
+}
+
+.tarjeta-texto h3 {
+    font-size: 1.4rem;
+    margin: 0.4rem 0 0 0;
+    color: var(--rojo-claro);
+    text-shadow: 0 0 6px rgba(255, 26, 26, 0.6);
+}
+
+.tarjeta-texto p {
+    margin: 0;
+}
+
+.temporada {
+    font-weight: 600;
+}
+
+.marca-patro {
+    font-size: 0.9rem;
+    color: var(--apagado);
+}
+
+.etiqueta {
+    display: inline-block;
+    background-color: var(--rojo);
+    color: #ffffff;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0.15rem 0.7rem;
+    border-radius: 20px;
+}
+
+.ver-mas {
+    display: inline-block;
+    margin-top: 0.7rem;
+    color: var(--rojo-claro);
+    font-weight: 600;
+}
+
+/* --- Sobre el proyecto: rejilla con CSS Grid --- */
+.sobre {
+    background-color: var(--carbon);
+    border-top: 1px solid rgba(255, 26, 26, 0.4);
+}
+
+.sobre-intro {
+    max-width: 720px;
+}
+
+.sobre-rejilla {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.sobre-caja {
+    background-color: var(--negro);
+    border-top: 4px solid var(--rojo);
+    box-shadow: 0 0 8px rgba(255, 26, 26, 0.5);
+    border-radius: 8px;
+    padding: 1.2rem 1.4rem;
+}
+
+.sobre-caja h3 {
+    font-size: 1.3rem;
+}
+
+/* --- Página de detalle --- */
+.volver {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.detalle-dibujo {
+    background-color: #ffffff;
+    border: 2px solid var(--rojo);
+    box-shadow: 0 0 12px var(--rojo), 0 0 28px rgba(255, 26, 26, 0.4);
+    border-radius: 14px;
+    padding: 2rem;
+}
+
+.detalle-dibujo .camiseta-svg {
+    max-height: 340px;
+}
+
+.detalle-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.detalle-titulo {
+    font-size: 2.6rem;
+    margin: 0.6rem 0 0.4rem 0;
+}
+
+.detalle-resumen {
+    font-size: 1.15rem;
+    color: var(--apagado);
+}
+
+.ficha {
+    --bs-table-bg: var(--carbon);
+    --bs-table-color: var(--texto);
+    --bs-table-border-color: rgba(255, 26, 26, 0.5);
+    margin: 1.5rem 0;
+}
+
+.ficha th {
+    width: 38%;
+    --bs-table-bg: var(--gris);
+    color: var(--rojo-claro);
+}
+
+main h2 {
+    font-size: 1.7rem;
+    margin-top: 1.8rem;
+}
+
+.curiosidades li,
+.fuentes li {
+    margin-bottom: 0.4rem;
+}
+
+.fuentes {
+    font-size: 0.95rem;
+}
+
+/* --- Pie --- */
+.pie {
+    background-color: var(--negro);
+    border-top: 3px solid var(--rojo);
+    box-shadow: 0 -4px 16px rgba(255, 26, 26, 0.55);
+    color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+}
+
+.pie p {
+    margin: 0;
+}
+
+/* ------------------------------------------------------------
+   Media queries (responsive)
+   ------------------------------------------------------------ */
+
+/* Tablets y pantallas pequeñas */
+@media (max-width: 780px) {
+    .portada {
+        padding: 3.5rem 0 4rem 0;
+    }
+
+    .portada h1 {
+        font-size: 3rem;
+    }
+
+    .sobre-rejilla {
+        grid-template-columns: 1fr;
+    }
+
+    .detalle-titulo {
+        font-size: 2.1rem;
+    }
+
+    .seccion {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+}
+
+/* Móviles */
+@media (max-width: 480px) {
+    .portada h1 {
+        font-size: 2.3rem;
+    }
+
+    .portada-texto {
+        font-size: 1rem;
+    }
+
+    .marca {
+        font-size: 1.05rem;
+    }
+
+    .seccion h2 {
+        font-size: 1.8rem;
+    }
+
+    .detalle-nav {
+        flex-direction: column;
+    }
+
+    .detalle-dibujo {
+        padding: 1rem;
+    }
+
+    .ficha th {
+        width: 45%;
+    }
+}

@@ -99,4 +99,21 @@ $(document).ready(function() {
     $("#fSelecciones").click(function() {
         pintar("Selección");
     });
+
+    // Peticiones de camisetas: se muestran debajo del formulario
+    $("#btnPedir").click(function() {
+        const nombre = $("#pedidoNombre").val();
+        const texto = $("#pedidoTexto").val();
+        if (nombre == "" || texto == "") {
+            $("#pedidoGracias").html("");
+            $("#pedidoAviso").html("Escribe tu nombre y la camiseta que quieres ver.");
+        } else {
+            $("#pedidoAviso").html("");
+            $("#pedidoGracias").html("&iexcl;Gracias por tu petición, " + nombre + "! La tendremos en cuenta.");
+            $("#sinPedidos").html("");
+            $("#listaPedidos").append('<div class="pedido"><strong>' + nombre + '</strong> pide: ' + texto + '</div>');
+            $("#pedidoNombre").val("");
+            $("#pedidoTexto").val("");
+        }
+    });
 });

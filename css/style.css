@@ -308,6 +308,53 @@ main h2 {
     font-size: 0.95rem;
 }
 
+/* --- Peticiones --- */
+.pedido-form {
+    background-color: var(--carbon);
+    border: 2px solid var(--rojo);
+    border-radius: 14px;
+    box-shadow: 0 0 10px var(--rojo), 0 0 24px rgba(255, 26, 26, 0.35);
+    padding: 1.4rem;
+    margin-bottom: 2rem;
+}
+
+.pedido-form .btn {
+    margin-top: 1.2rem;
+}
+
+.pedido-aviso {
+    margin: 0.8rem 0 0 0;
+    color: var(--rojo-claro);
+    font-weight: 600;
+}
+
+.pedido-gracias {
+    margin: 0.8rem 0 0 0;
+    color: #7dff9a;
+    font-weight: 600;
+}
+
+.pedido-gracias:empty,
+.pedido-aviso:empty {
+    display: none;
+}
+
+.sin-pedidos {
+    color: var(--apagado);
+}
+
+.sin-pedidos:empty {
+    display: none;
+}
+
+.pedido {
+    background-color: var(--carbon);
+    border-left: 5px solid var(--rojo);
+    border-radius: 6px;
+    padding: 0.7rem 1rem;
+    margin-bottom: 0.7rem;
+}
+
 /* --- Pie --- */
 .pie {
     background-color: var(--negro);

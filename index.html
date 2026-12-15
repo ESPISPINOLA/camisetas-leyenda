@@ -46,6 +46,7 @@
                     <ul class="navbar-nav ms-auto">
                         <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
                         <li class="nav-item"><a class="nav-link" href="#coleccion">Colección</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#pedidos">Pide tu camiseta</a></li>
                         <li class="nav-item"><a class="nav-link" href="#sobre">Sobre el proyecto</a></li>
                     </ul>
                 </div>
@@ -85,6 +86,30 @@
 
             <!-- Aquí se cargan las tarjetas desde data/camisetas.json -->
             <div id="lista" class="row g-4"></div>
+        </section>
+
+        <!-- Peticiones de camisetas -->
+        <section id="pedidos" class="container seccion">
+            <h2>Pide tu camiseta</h2>
+            <p>¿Echas en falta alguna camiseta? Cuéntanos cuál te gustaría ver en la web.</p>
+            <div class="pedido-form">
+                <div class="row g-3">
+                    <div class="col-12 col-md-4">
+                        <label for="pedidoNombre" class="form-label">Tu nombre</label>
+                        <input id="pedidoNombre" class="form-control" type="text" placeholder="Tu nombre">
+                    </div>
+                    <div class="col-12 col-md-8">
+                        <label for="pedidoTexto" class="form-label">Camiseta que quieres ver</label>
+                        <input id="pedidoTexto" class="form-control" type="text" placeholder="Por ejemplo: Alemania 2014">
+                    </div>
+                </div>
+                <button id="btnPedir" class="btn btn-danger" type="button">Enviar petición</button>
+                <p id="pedidoAviso" class="pedido-aviso"></p>
+                <p id="pedidoGracias" class="pedido-gracias"></p>
+            </div>
+            <h3>Peticiones</h3>
+            <p id="sinPedidos" class="sin-pedidos">Todavía no hay peticiones. ¡Sé el primero!</p>
+            <div id="listaPedidos"></div>
         </section>
 
         <section id="sobre" class="sobre">
